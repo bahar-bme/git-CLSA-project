@@ -100,18 +100,6 @@ import seaborn as sns
 from scipy import stats
 
 
-import matplotlib.pyplot as plt
-import pandas as pd
-import seaborn as sns
-from scipy import stats
-
-
-import matplotlib.pyplot as plt
-import numpy as np
-import pandas as pd
-from scipy import stats
-
-
 def evaluate_distribution_and_significance(df, continuous_col, binary_col):
         temp_numeric = pd.to_numeric(df[continuous_col], errors="coerce")
 
@@ -149,6 +137,7 @@ def evaluate_distribution_and_significance(df, continuous_col, binary_col):
         print("==================================================")
         print(f"Healthy (0) Group Sample Size:  {len(group_0)}")
         print(f"AF (1) Group Sample Size: {len(group_1)}\n")
+        
 
         # 4. Distribution Metrics
         print("--- Distribution Metrics ---")
@@ -167,7 +156,7 @@ def evaluate_distribution_and_significance(df, continuous_col, binary_col):
 
         # Clean up column labels for titles
         clean_cont_label = continuous_col.replace("_", " ") 
-        clean_bin_label = binary_col.replace("_", " ") 
+        clean_bin_label  = binary_col.replace("_", " ") 
 
         # 6. Set up a grid with 2 plots side-by-side (1 row, 2 columns)
         fig, axes = plt.subplots(1, 2, figsize=(16, 6))
